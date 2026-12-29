@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+dist.zip
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.vs/
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.user
+*.sw?
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
